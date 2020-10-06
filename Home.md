@@ -2,10 +2,10 @@
 
 ## Sommaire
 
-- [Introduction](https://github.com/divtec-cejef/2020-PO-KinectObject/wiki/Home/_edit#introduction)
-- [Description de l'objectif à atteindre](https://github.com/divtec-cejef/2020-PO-KinectObject/wiki/Home/_edit#description-de-lobjectif-%C3%A0-atteindre)
-- [Tâches effectuées sur Unity](https://github.com/divtec-cejef/2020-PO-KinectObject/wiki/Home/_edit#t%C3%A2ches-effectu%C3%A9es-sur-unity)
-- [Sources](https://github.com/divtec-cejef/2020-PO-KinectObject/wiki/Home/_edit#sources)
+- [Introduction](https://github.com/divtec-cejef/2020-PO-KinectObject/wiki/Home/#introduction)
+- [Description de l'objectif à atteindre](https://github.com/divtec-cejef/2020-PO-KinectObject/wiki/Home/#description-de-lobjectif-%C3%A0-atteindre)
+- [Tâches effectuées sur Unity](https://github.com/divtec-cejef/2020-PO-KinectObject/wiki/Home/#t%C3%A2ches-effectu%C3%A9es-sur-unity)
+- [Sources](https://github.com/divtec-cejef/2020-PO-KinectObject/wiki/Home/#sources)
 
 ### Introduction
 
