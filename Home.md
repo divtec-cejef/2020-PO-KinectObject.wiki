@@ -38,7 +38,7 @@ Créer un nouveau projet :
 3. Importer _Kinect.2.0.1410.19000 unity package_
 4. Glisser les répertoire _GreenScreen_ et _KinectView_ dans l'_assets_ de projet en unity.
 5. Dans Unity créer un nouveau _gameObject_ .
-6. Dans l'inspector de ce gameObject, aller au "Add component" et ajouter le script_BodySource Manager.cs_.
+6. Dans l'inspector de ce gameObject, aller au "Add component" et ajouter le script _BodySourceManager.cs_ .
 7. Créer un nouveau gameObject et y attacher le scripts _DetectJoints.cs_ .
 8. Glisser l’objet qui vous avez créé dans _Body Src Manager_.
 9. Choisissez l’élément qui correspond aux parti de corps depuis la liste déroulante de Tracked Joint.
