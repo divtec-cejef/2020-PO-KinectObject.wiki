@@ -26,7 +26,7 @@ La version d'Unity à installer est la 2020.1.4f1, trouvable dans la section Arc
 Pour connecter la Kinect V2 à un PC, il a fallu acheter un adaptateur qui est nécessaire pour l’utilisation sur PC. Il permet de compenser l'alimentation insuffisante en électricité du port USB 3.0 mais aussi de détecter le port Xbox One comme un port USB 3.0. La Kinect V2 sera posée à environ 72cm du sol.
 
 <p align="center">
-  <img src="https://m.media-amazon.com/images/I/31jjH9UDQ4L.jpg" alt="Alimentation de la caméra" />
+  <img src="https://m.media-amazon.com/images/I/31jjH9UDQ4L.jpg" alt="Alimentation de la caméra">
 </p>
 
 
@@ -38,11 +38,13 @@ Créer un nouveau projet :
 3. Importer _Kinect.2.0.1410.19000 unity package_
 4. Glisser les répertoire _GreenScreen_ et _KinectView_ dans l'_assets_ de projet en unity.
 5. Dans Unity créer un nouveau _gameObject_ .
-6. Dans l'inspector de ce gameObject, aller au "Add component" et ajouter le script _BodySourceManager.cs_ .
+6. Dans l'inspector de ce gameObject, aller au "Add component" et ajouter le script"BodySource Manager.cs".
 7. Créer un nouveau gameObject et y attacher le scripts _DetectJoints.cs_ .
 8. Glisser l’objet qui vous avez créé dans _Body Src Manager_.
 9. Choisissez l’élément qui correspond aux parti de corps depuis la liste déroulante de Tracked Joint.
 
 ### Sources
 
+- Documentation PDF du BitRunner
+- StackOverFlow
 
