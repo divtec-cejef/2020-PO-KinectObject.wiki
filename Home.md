@@ -60,5 +60,5 @@ Procédure pour mettre en place le projet Unity (vous ne devez pas avoir de proj
 - Documentation PDF du BitRunner
 - StackOverFlow
 
-<p align="center">[Haut de la page](https://github.com/divtec-cejef/2020-PO-KinectObject/wiki/Home/_edit#sommaire)</p>
+<p align="center"><a href="#top">Haut de la page</a></p>
 
