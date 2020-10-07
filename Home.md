@@ -4,7 +4,7 @@
 
 - [Introduction](#introduction)
 - [Description ](#description-de-lobjectif-%C3%A0-atteindre)
-- [Tâches effectuées sur Unity](#t%C3%A2ches-effectu%C3%A9es-sur-unity)
+- [Pré-requis](#pr%C3%A9-requis)
 - [Sources](#sources)
 
 ### Introduction
@@ -60,5 +60,5 @@ Procédure pour mettre en place le projet Unity (vous ne devez pas avoir de proj
 - Documentation PDF du BitRunner
 - StackOverFlow
 
-<p align="center">[Haut de la page](#introduction)</p>
+<p align="center">[Haut de la page](https://github.com/divtec-cejef/2020-PO-KinectObject/wiki/Home/_edit#sommaire)</p>
 
